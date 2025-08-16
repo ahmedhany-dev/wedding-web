@@ -1,0 +1,250 @@
+/* Home */
+#home_id{
+    width:1128.8px;
+    height:703.2px;
+    letter-spacing: 0.27rem;  
+}
+.home-background-image{
+    background-image: url(Photo/wedding_couple.jpg);
+    min-height: 100%;
+    min-width: 100%;
+    background-position: center;
+    background-size: cover;
+    filter: grayscale(50%); 
+}
+.invetation-background-image{
+    background-image: url(Photo/flowers.jpg);
+    min-height: 100%;
+    min-width: 100%;
+    background-position: center;
+    background-size: cover;
+    
+}
+.centre{
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+   
+}
+.home_class{
+    font-family: "Raleway", sans-serif;  
+    color: white;
+    line-height: 1.5; 
+    font-weight: 400;
+    margin: 5px 0;
+}
+.text-size{
+    font-size: 64px;
+}
+.h222{
+    font-weight: 550;
+}
+
+
+
+
+
+
+
+/* Navbar */
+.navbar{
+    height:54.5px;
+     
+    background-color: rgba(255, 255, 255, 0.741);
+    transition: background-color 0.3s ease;
+    
+    }
+    .navbar:hover {
+        background-color: white ;
+    }
+.navbar-nav{
+    min-width: 100%;  
+}
+.nav-link{
+    font-family: "Raleway", sans-serif;     
+    width: 25%;
+    text-align: center;
+  
+}
+.btn-custom {
+    transition: background-color 0.3s ease;
+}
+.btn-custom:hover {
+    background-color: #a2a8ae;
+}
+.btn-custom1 {
+    transition: background-color 0.3s ease;
+}
+.btn-custom1:hover {
+    background-color: #000000;
+    color: white !important;
+}
+
+
+
+
+
+
+
+/* About Jane & John */
+.section-2{
+    padding:70px;
+    background-color: #ffdddd !important;
+    filter: grayscale(55%);
+}
+.img-siz{
+    max-width: 980px;
+    margin-left: auto;
+    margin-right: auto; 
+}
+.text55{
+    text-align: center;
+    color: #727272;
+    font-family: "Raleway", sans-serif;  
+    line-height: 1.5; 
+    margin: 5px 0;
+}
+.first-img{
+    width:100%;
+    margin:32px 0;
+    filter: grayscale(55%);
+    border-radius: 1%;
+}
+.btn{
+width:178.45px ;
+height: 60px;
+}
+.btn55{
+    text-align: center;
+}
+.btn-dark{
+    border: none;
+    color: #fff ;
+    background-color: #000 !important;
+    
+}
+.btn-dark:hover {
+    border: none;
+    background-color: #a2a8ae !important;  
+    color: black !important;
+       
+}
+
+
+
+
+
+
+
+/* invetation */
+.text-inv{
+    font-size: 64px 
+}
+.centre2{
+    display: flex;
+    flex-direction: column; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    text-align: center; 
+}
+
+
+
+
+
+
+
+/* information */
+.inform{
+    padding: 64px;
+    background-color: #ffdddd !important;
+    filter: grayscale(55%);
+    text-align: center;
+}
+.img-2{
+    max-width: 980px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.coll{
+    color: #727272;
+    text-align: center;
+    font-family: "Raleway", sans-serif;  
+    margin: 5px 0;
+    padding-bottom: 30px;
+}
+.second-img{
+    width:100%;
+    margin:30px 0;
+    filter: grayscale(55%);
+    border-radius: 1%;
+}
+.grayy{
+    color: #000000;
+    line-height: 2.9rem !important; 
+
+}
+
+
+
+
+
+
+
+/* RSVP */
+.RSVP{
+    padding: 64px;
+    background-color: #ffdddd !important;
+    letter-spacing: 0.27rem;      
+    text-align: center;  
+}
+.cccc{
+    color: #000 !important;
+    line-height: 4rem !important;
+    font-size: 35px;
+}
+.btttn{
+    width:181.06px ;
+    height: 64px;
+    font-size: 24px !important;
+    }
+    .btn-pink{
+        border: none;
+        color: #ffffff !important;
+        background-color: #f9827a !important;
+        
+        
+    }
+    .btn-pink:hover {
+        border: none;
+        background-color: #a2a8ae !important;  
+        color: black !important;
+           
+    }
+
+
+
+
+
+
+
+  /* Footer */
+.foot{
+    margin-bottom:32px
+}
+.fofo{
+    text-align: center;
+    background-color: #000;
+    color: white;
+    padding: 16px;
+}
+.hover-text-green{
+    color: #ffffff !important;
+}
+.hover-text-green:hover{
+ 
+    color: green !important;  
+}
